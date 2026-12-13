@@ -1,2 +1,2 @@
-# devine-le-nombre
-A simple Python number guessing game where the player tries to guess a randomly generated number.
+#some of my codes
+here are some of the codes i wrote
